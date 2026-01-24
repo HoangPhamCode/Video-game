@@ -8,7 +8,7 @@ pygame.mixer.set_num_channels(32)
 screen = pygame.display.set_mode((800, 600))
 clock = pygame.time.Clock()
 font = pygame.font.Font(None, 36)
-pygame.display.set_caption("Dragonair Gang favorite game")
+pygame.display.set_caption("Duck Killer")
 
 # Const
 WIDTH = 800
